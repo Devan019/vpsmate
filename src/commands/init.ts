@@ -44,6 +44,19 @@ export default async function initCommand(
     process.exit(1);
   }
 
+  const major = Number(process.versions.node.split(".")[0]);
+
+  if (major < 20) {
+    console.log(
+      chalk.red(
+        "VPSMate requires Node.js 20+"
+      )
+    );
+
+    process.exit(1);
+  }
+
+
   console.log(chalk.cyan("\n🚀 VPSMate Setup\n"));
 
   // 2. Request sudo access

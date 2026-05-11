@@ -16,10 +16,10 @@ Deploy Docker apps with automatic HTTPS and Nginx configuration.
 ## Requirements
 
 - Ubuntu VPS
+- Node.js 20+
+- npm/npx
 - Docker
 - Public domain
-- Open ports 80 and 443
-
 ---
 
 ## Usage

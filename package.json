@@ -19,7 +19,7 @@
     "deployment",
     "reverse-proxy"
   ],
-  "author": "",
+  "author": "Devan Chauhan",
   "license": "MIT",
   "type": "module",
   "dependencies": {
