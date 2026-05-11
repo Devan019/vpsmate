@@ -1,7 +1,7 @@
 {
   "name": "vpsmate",
   "version": "1.0.1",
-  "description": "",
+  "description": "Automatic SSL + Nginx setup for VPS deployments",
   "main": "index.js",
   "bin": {
     "vpsmate": "./dist/index.js"
